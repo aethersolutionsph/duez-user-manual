@@ -1,0 +1,54 @@
+# GitHub Pages Configuration for Duez Documentation
+
+# Site settings
+title: Duez
+description: Quote. Invoice. Get paid. Quotations, invoices and receipts for Android
+url: "https://aethersolutionsph.github.io"
+baseurl: ""
+
+# Build settings
+markdown: kramdown
+plugins: []
+kramdown:
+  input: GFM
+  syntax_highlighter: rouge
+  hard_wrap: false
+  auto_ids: true
+
+# Defaults
+defaults:
+  - scope:
+      path: ""
+      type: "pages"
+    values:
+      layout: "default"
+
+# Exclude from processing
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+
+# App-specific information
+app:
+  name: Duez
+  version: 1.0.0
+  package: com.grimstudio.duez
+  playstore_url: https://play.google.com/store/apps/details?id=com.grimstudio.duez
+  support_email: aether.solutionsph@gmail.com
+
+# Navigation links
+navigation:
+  home_url: https://aethersolutionsph.github.io/duez-home/
+  privacy_url: https://aethersolutionsph.github.io/duez-privacy/
+  terms_url: https://aethersolutionsph.github.io/duez-terms/
+  manual_url: https://aethersolutionsph.github.io/duez-user-manual/
+  delete_url: https://aethersolutionsph.github.io/duez-delete-account/
+  support_email: aether.solutionsph@gmail.com
+
+# Color scheme (Duez brand)
+colors:
+  ink: "#161c34"
+  brand: "#e4572e"
+  teal: "#1b998b"
+  background: "#f4f5f8"
