@@ -279,7 +279,9 @@ Go to **Settings → Account**.
 ## Troubleshooting
 
 **I'm offline. Can I still use Duez?**
-Yes. You can make, share and convert quotes and invoices, record payments and send receipts without a connection. Everything syncs when you're back online. While you're online, Duez sets the next few document numbers aside on your phone, so documents made offline get their number right away. If you go offline right after installing, before any numbers are set aside, Duez saves the document and numbers it once you're back online.
+Partly. Without a connection you can open Duez, look up any quote or invoice, make and edit quotes and invoices, add clients and record payments. Everything syncs when you're back online.
+
+Sending needs a connection: document numbers come from your account online so they always stay in order, with no gaps, even if you use Duez on two phones. A quote you make offline is saved as a draft and gets its number the next time you open Duez online. Then you can share it, convert it to an invoice or send a receipt.
 
 **My new client doesn't show up when I pick a client.**
 The list updates by itself. If you added the client on another phone, wait a moment for it to sync, or check your connection.
